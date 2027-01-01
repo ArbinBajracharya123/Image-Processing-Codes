@@ -24,12 +24,12 @@ For example, the folder for Lab 1 covers Exercises 1.1 to 1.4, from loading imag
 
 - Python 3
 - Jupyter Notebook, JupyterLab or VS Code with the Jupyter extension
-- OpenCV, NumPy, Matplotlib and scikit-image
+- OpenCV, NumPy, Matplotlib, scikit-image, and scipy
 
 Install the libraries with:
 
 ```bash
-pip install opencv-python numpy matplotlib scikit-image
+pip install opencv-python numpy matplotlib scikit-image scipy
 ```
 
 ## How to Use
