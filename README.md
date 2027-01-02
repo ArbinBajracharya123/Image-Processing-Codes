@@ -6,7 +6,7 @@ This repository contains the source code for the Image Processing lab work.
 
 | S.N. | Lab Title | Folder |
 |------|-----------|--------|
-| 1 | Introduction to Digital Images: Loading and Displaying Images, Creating Images from Scratch, Sampling and Quantization, Neighborhood and Connectivity | `Lab01_Digital_Images` |
+| 1 | Introduction to Digital Images: Loading and Displaying Images, Creating Images from Scratch, Sampling and Quantization, Neighborhood and Connectivity, Magnification | `Lab01_Digital_Images` |
 | 2 | Spatial Domain Image Enhancement: Gray Level Transformations, Bit Plane Slicing, Histogram Processing, Histogram Matching | `Lab02_Image_Enhancement` |
 | 3 | Spatial Filtering: Basic Spatial Filtering, Non-linear Filters, Sharpening Filters, Unsharp Masking | `Lab03_Spatial_Filtering` |
 | 4 | Frequency Domain Processing: Fourier Transform Basics, Frequency Domain Filters, Band-pass and Band-reject Filters, Other Image Transforms | `Lab04_Frequency_Domain` |
